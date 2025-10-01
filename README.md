@@ -7,7 +7,7 @@ Quick indentation toggling for Neovim.
 ### lazy.nvim
 ```lua
 {
-  "yourusername/indent-toggle.nvim",
+  "alex-k03/nvim-toggle-indentation",
   config = function()
     require("indent-toggle").setup({
       small_indent = 2,      -- default: 2
@@ -21,7 +21,7 @@ Quick indentation toggling for Neovim.
 ### With prettier integration and keybindings
 ```lua
 {
-  "yourusername/indent-toggle.nvim",
+  "alex-k03/nvim-toggle-indentation",
   config = function()
     require("indent-toggle").setup({
       update_prettier = true,
